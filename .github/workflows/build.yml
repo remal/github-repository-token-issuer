@@ -84,7 +84,7 @@ jobs:
       working-directory: ./function
       run: go vet ./...
     - name: Go - Lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10.0.0
       with:
         working-directory: function
     - name: Go - Test
