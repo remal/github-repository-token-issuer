@@ -10,8 +10,8 @@ cloud.google.com/go/functions v1.28.0 h1:JmB16yXOmEzntKnufnp4UXdISFMZafyc89rtBX9
 cloud.google.com/go/functions v1.28.0/go.mod h1:lkRfv4518GO/zD7//ZPP7evCZsS60avwTN5ABYuT61o=
 cloud.google.com/go/iam v1.15.1 h1:i6EXLKyIi0Sh72p+5+Fz0PfnzB63bkneVpaBCGrjlWs=
 cloud.google.com/go/iam v1.15.1/go.mod h1:nDJ/rfCzLKyBUY1AeiSQwOAJg/AN7zZ2QmNzRTcK2jM=
-cloud.google.com/go/longrunning v1.5.0 h1:aGonu6LHQl38DyozLs2jxGieI4Ixk+7GTnmHVcHt8zA=
-cloud.google.com/go/longrunning v1.5.0/go.mod h1:vjM1U85ZQuTv8lJoUBSA44HLWvM6BBFeaSJYGFF1Q00=
+cloud.google.com/go/longrunning v1.6.0 h1:Bq/qwA7qNnSniVX0MUiy+VxUkLL/6b2tS33Zup29nVU=
+cloud.google.com/go/longrunning v1.6.0/go.mod h1:4LCDE2kCTCkPpOOYBC5V4lMK48reUYaLPy6tHryhbDI=
 cloud.google.com/go/secretmanager v1.25.0 h1:JxLSZc0OEDaC5el/ZbLqyj1t7xKVBYjNq2TFndrUzVw=
 cloud.google.com/go/secretmanager v1.25.0/go.mod h1:W7s0eRMezLCkhFs48OWQ/uTVt6QG0MMvN2zjoyt+d+U=
 github.com/GoogleCloudPlatform/functions-framework-go v1.9.3 h1:go8ZcYSoFyyc4DHK6XdmzFLhlSpa4XjzunBfgId6QV8=
